@@ -1,0 +1,35 @@
+no,original_column,status,explanation
+1,activity_comment,Not present in cleaned modelling table,Not retained; free-text activity annotation not used as a model feature.
+2,activity_properties,Not present in cleaned modelling table,Not retained; nested auxiliary properties were not part of the selected modelling inputs.
+3,assay_description,Not present in cleaned modelling table,Not retained in the compound-level modelling table; assay context is represented only by selected assay metadata.
+4,assay_variant_accession,Not present in cleaned modelling table,Not retained; variant metadata was not selected as a modelling feature.
+5,assay_variant_mutation,Not present in cleaned modelling table,Not retained; variant metadata was not selected as a modelling feature.
+6,bao_endpoint,Not present in cleaned modelling table,Not retained; ontology endpoint metadata was not selected as a modelling feature.
+7,bao_format,Not present in cleaned modelling table,Not retained; ontology assay-format metadata was not selected as a modelling feature.
+8,bao_label,Not present in cleaned modelling table,Not retained; descriptive assay-format label was not selected as a modelling feature.
+9,data_validity_comment,Not present in cleaned modelling table,Used as a data-quality filter where applicable; not retained as a model input column.
+10,data_validity_description,Not present in cleaned modelling table,Descriptive explanation of validity flags; not retained as a model input column.
+11,document_journal,Not present in cleaned modelling table,Source-publication metadata not retained in the compound-level modelling table.
+12,ligand_efficiency,Not present in cleaned modelling table,Nested ligand-efficiency metrics not selected as model inputs.
+13,molecule_pref_name,Not present in cleaned modelling table,Compound preferred name not retained; compound identifiers and structures were retained instead.
+14,pchembl_value,Not present in cleaned modelling table,Not retained under this raw column name; model target is represented as pIC50.
+15,potential_duplicate,Not present in cleaned modelling table,Used/considered during data curation; not retained as a model input column.
+16,qudt_units,Not present in cleaned modelling table,Unit ontology metadata not retained; measurements were standardized to nM.
+17,record_id,Not present in cleaned modelling table,Source record identifier not retained in the compound-level modelling table; activity_id was retained.
+18,relation,Not present in cleaned modelling table,Not retained in the modelling table; source relation requires separate authoritative verification in provenance.
+19,src_id,Not present in cleaned modelling table,Source database identifier not retained as a model input.
+20,standard_flag,Not present in cleaned modelling table,ChEMBL standardization metadata not retained as a model input.
+21,standard_relation,Not present in cleaned modelling table,Not retained in the modelling table; relation operator is tracked in provenance pending verification.
+22,standard_text_value,Not present in cleaned modelling table,Text-form measurement field not retained in the compound-level modelling table.
+23,standard_type,Not present in cleaned modelling table,Not retained under this raw name; the curated table represents the selected endpoint as IC50.
+24,standard_units,Not present in cleaned modelling table,Not retained under this raw name; measurements were standardized to nM.
+25,standard_upper_value,Not present in cleaned modelling table,Upper-bound measurement field not retained in the compound-level modelling table.
+26,standard_value,Not present in cleaned modelling table,Not retained under this raw name; the curated response includes IC50_nM derived from pIC50.
+27,target_tax_id,Not present in cleaned modelling table,Taxonomy identifier not retained; target organism and target identifiers were retained.
+28,text_value,Not present in cleaned modelling table,Text-form measurement field not retained in the compound-level modelling table.
+29,toid,Not present in cleaned modelling table,Target ontology identifier not selected as a modelling feature.
+30,type,Not present in cleaned modelling table,Original activity-type field not retained; selected endpoint is represented by the curated IC50 target.
+31,units,Not present in cleaned modelling table,Original unit field not retained; measurements were standardized to nM.
+32,uo_units,Not present in cleaned modelling table,Unit ontology identifier not retained; measurements were standardized to nM.
+33,upper_value,Not present in cleaned modelling table,Upper-bound measurement field not retained in the compound-level modelling table.
+34,value,Not present in cleaned modelling table,Original source value field not retained as a separate modelling column.
