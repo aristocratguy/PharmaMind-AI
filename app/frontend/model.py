@@ -1,4 +1,4 @@
-"""Model code only. No Streamlit in this file.
+git"""Model code only. No Streamlit in this file.
 Gift and Spetsnaz replace the placeholder functions below; app.py stays unchanged
 as long as the function names and return types stay the same."""
 import hashlib
