@@ -1,0 +1,29 @@
+﻿Compound,Plant(s) in our list,Whole-parasite P. falciparum result (as published),Approx. µM (my arithmetic),Strain / assay,Source,PfDHODH enzyme data found?,Note
+Palmatine,Annickia kummeriae,IC50 0.080 ± 0.001 µg/mL,~0.23,K1,"BMC Complement Altern Med 2013 (PMC3599822, Table 3: alkaloids from Annickia kummeriae)",None found,"Most potent plant compound found; selectivity index 1,154 per paper"
+Jatrorrhizine,Annickia kummeriae,IC50 0.24 ± 0.002 µg/mL,~0.7,K1,same (Table 3),None found,
+Lysicamine,Annickia kummeriae,IC50 2.4 ± 0.642 µg/mL,~7.9,K1,same (Table 3),None found,Selectivity index only 1.5 (also toxic to mammalian cells)
+Plumbagin,Diospyros canaliculata,"IC50 580 nM (3D7); 370 nM (K1), medians",580 / 370 nM,"3D7, K1","BMC Complement Altern Med 2014 (PMC3897931), 'Antimalarial activity of plumbagin in vitro and in animal models'",None found,"Reported to inhibit dihydroorotase, a different enzyme - not DHODH"
+Knipholone,Kniphofia foliosa,IC50 1.1 ± 0.2 µM,1.1,Dd2,PMC3919637 (Kniphofia ensifolia paper; title/journal not shown on page),None found,Compound from a related Kniphofia species
+Chrysophanol,Aloe pulcherrima,IC50 ~58 µM,58,Dd2,PMC3919637 (same paper),None found,Weak
+Knipholone anthrone,Kniphofia foliosa,Not found (pages not readable),,,Planta Med 1999;65:757 and PubMed 24273862 exist but could not be opened,None found,Needs manual check
+Aloin A / Aloin B,Aloe percrassa,Aloin: EC50 67 µg/mL (MRC-2); cited IC50 169.76 ± 11.5 µg/mL (3D7),~160 (own study),MRC-2; 3D7,BMC Complement Altern Med 2017 (PMC5514507),None found,Mixture of A/B not separated; weak
+Isoquercitrin,Ekebergia capensis,IC50 66 ± 10 µM (3D7); 66 ± 18 µM (7G8),66,"3D7, 7G8","BMC Research Notes 2008, 1:26 'Common dietary flavonoids inhibit the growth of the intraerythrocytic malaria parasite' (PMC2518919)",None found,Weak
+Amentoflavone,Drypetes gerrardii,No value; described as 'almost negligible activity'. Tetramethoxy derivative 1.99 ± 0.42 µM,,strain not stated,"Chem Biodivers 2024, doi 10.1002/cbdv.202401576 (Bauri et al.)",None found,"Page was a summary (ctegd.uga.edu), not the full paper"
+Ursolic acid,Mimusops caffra,IC50 36 µM,36,3D7,"Molecules 2012, 17:12003 (doi 10.3390/molecules171012003); same value in Malaria J 2013 (PMC3616855)",None found,Weak
+Lupeol,Erythrina caffra,"Active, 5.6-80.3 µM range (exact value not in text read)",,"3D7, Dd2",PMC4653334,None found,"Exact value is in Table 2, not read"
+Betulin,Diospyros canaliculata,"Active, 5.6-80.3 µM range (exact value not in text read)",,"3D7, Dd2",PMC4653334,None found,Same caveat
+Oleanolic acid,Ekebergia capensis,Not found,,,,None found,
+Deguelin,Tephrosia elata,IC50 6.3 µg/mL,~16,D6 (chloroquine-sensitive),"Malaria J 2011, 10 Suppl 1:S5 (PMC3059463), Table 1",None found,Moderate
+Obovatin,Tephrosia elata,IC50 4.9 µg/mL,~15,D6,same,None found,Moderate
+Obovatin methyl ether,Tephrosia elata,IC50 3.8 µg/mL,~11,D6,same,None found,Moderate
+Pinocembrin,Dodonaea angustifolia,In vivo only (P. berghei mice): 77% suppression at 20 mg/kg; no IC50 found,,P. berghei in mice,Curr Bioact Compd 2017;13:268 (Melaku et al.); BMC Chem 2022 (PMC9128099),None found,Not comparable to an IC50
+Santin,Dodonaea angustifolia,In vivo only: 80.95% suppression at 50 mg/kg,,P. berghei in mice,Curr Bioact Compd 2017;13:268,None found,
+"5,7,4'-Trihydroxy-3,6-dimethoxyflavone",Dodonaea angustifolia,Not tested,,,Curr Bioact Compd 2017 says not tested,None found,
+"5,6,7-Trihydroxy-3,4'-dimethoxyflavone",Dodonaea angustifolia,Not tested,,,same,None found,
+Methyl gallate,Vachellia xanthophloea,IC50 0.0128 µM in abstract vs 0.0025 µg/mL in table (units conflict); cited elsewhere 3.5 µg/mL,,3D7,"Pharmacognosy Res 2017;9(Suppl 1):S57 (PMC5757328), polyphenols from Alectryon serratus",None found,Treat with caution: the paper's own units disagree and the value is implausibly potent
+Epicatechin,Pappea capensis,Not found,,,,None found,
+Astragalin,Ekebergia capensis,Not found,,,,None found,
+Heliparvifoline,Oricia,Not found,,,,None found,
+Madecassic acid,Combretum racemosum,Not found,,,,None found,
+Friedelin,Drypetes gerrardii,Not found,,,,None found,
+Stigmasterol,Peperomia vulcanica,Not found,,,,None found,
