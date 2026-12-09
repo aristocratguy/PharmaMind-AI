@@ -1,9 +1,6 @@
+streamlit>=1.46
+rdkit
+scikit-learn==1.9.1
 pandas
 numpy
-scikit-learn
-matplotlib
-seaborn
-rdkit
-streamlit
-jupyter
 joblib
