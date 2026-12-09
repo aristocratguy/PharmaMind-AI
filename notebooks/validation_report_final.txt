@@ -1,0 +1,19 @@
+PharmaMind accuracy check, run in Google Colab with validate_accuracy.py on training_fingerprints.csv.
+Scaffold-grouped 5-fold cross-validation, 5 fold draws, 356 ChEMBL molecules, 102 scaffold groups.
+
+SEEN DATA (memorisation, not an accuracy figure): R2 0.94, RMSE 0.25, within 1.0 unit 100%
+
+NEW CHEMICAL FAMILIES (cross-validation), deployed model (max_features 0.3):
+  R2 0.21 (range 0.12 to 0.30), RMSE 0.89, MAE 0.73, Spearman 0.42
+  within 0.5 units 39%, within 1.0 unit 69%
+Earlier model (max_features 1.0):
+  R2 0.18 (range 0.07 to 0.30), RMSE 0.90, MAE 0.74, Spearman 0.39
+  within 0.5 units 39%, within 1.0 unit 69%
+Always guessing the average: RMSE 0.99, within 1.0 unit 61%
+
+EXTERNAL TEST, 138 BindingDB molecules, deployed model:
+  similarity >= 0.4 (n=44): Spearman 0.73, RMSE 1.00 (guess 1.34), MAE 0.81, within 1.0 unit 61% (guess 50%)
+  similarity <  0.4 (n=94): Spearman 0.24, RMSE 1.41 (guess 1.44), MAE 1.23, within 1.0 unit 34% (guess 34%)
+
+Note: cross-validation scores depend on how the folds fall. The same script gave R2 0.34 (0.31 to 0.36)
+and RMSE 0.81 in another environment. Treat R2 as roughly 0.2 to 0.35. External-test figures were identical.
